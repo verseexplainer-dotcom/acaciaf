@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Service Provider Profile - DianiConnect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d141b] dark:text-slate-50 min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-background-dark border-b border-solid border-[#e7edf3] dark:border-slate-800 px-4 md:px-20 py-3">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 text-primary" href="index.html">
+<div class="size-8">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#0d141b] dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">DianiConnect</h2>
+</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-[#4c739a] dark:text-slate-300 text-sm font-medium" href="providers.html">Browse Services</a>
+<a class="text-[#4c739a] dark:text-slate-300 text-sm font-medium" href="index.html#how-it-works">How it Works</a>
+<a class="text-[#4c739a] dark:text-slate-300 text-sm font-medium" href="index.html#about">About Diani Coast</a>
+<a class="text-primary text-sm font-bold" href="provider-registration.html">Become a Provider</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center bg-[#e7edf3] dark:bg-slate-800 rounded-lg px-3 py-1.5">
+<span class="material-symbols-outlined text-[#4c739a] text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40" placeholder="Search services..."/>
+</div>
+<div class="hidden md:flex items-center gap-2">
+<a class="text-sm font-semibold text-[#0d141b] dark:text-slate-300 hover:text-primary transition-colors px-2" href="index.html#contact">Contact</a>
+<a class="text-sm font-bold px-4 py-2 rounded-lg border border-[#e7edf3] dark:border-slate-700" href="login.html">Login</a>
+<a class="bg-primary text-white text-sm font-bold px-4 py-2 rounded-lg" href="signup.html">Sign Up</a>
+</div>
+<button aria-controls="profile-mobile-menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-900 p-2 text-[#0d141b] dark:text-white" id="profile-menu-toggle" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<div class="md:hidden hidden border-b border-[#e7edf3] dark:border-slate-800 bg-white dark:bg-background-dark" id="profile-mobile-menu">
+<div class="px-4 py-4 flex flex-col gap-3 text-sm">
+<a class="font-semibold" href="providers.html">Browse Services</a>
+<a href="index.html#how-it-works">How it Works</a>
+<a href="index.html#about">About Diani Coast</a>
+<a href="provider-registration.html">Become a Provider</a>
+<a href="index.html#contact">Contact</a>
+<div class="flex gap-2 pt-2">
+<a class="flex-1 text-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-900 py-2 font-bold" href="login.html">Login</a>
+<a class="flex-1 text-center rounded-lg bg-primary text-white py-2 font-bold" href="signup.html">Sign Up</a>
+</div>
+</div>
+</div>
+<main class="max-w-[1200px] mx-auto px-4 md:px-10 py-6">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 py-2 mb-4">
+<a class="text-[#4c739a] dark:text-slate-400 text-sm font-medium flex items-center gap-1" href="index.html">
+<span class="material-symbols-outlined text-sm">home</span> Home
+            </a>
+<span class="text-[#4c739a] dark:text-slate-600 text-sm">/</span>
+<a class="text-[#4c739a] dark:text-slate-400 text-sm font-medium" href="providers.html">Service Providers</a>
+<span class="text-[#4c739a] dark:text-slate-600 text-sm">/</span>
+<span class="text-[#0d141b] dark:text-slate-200 text-sm font-bold">Davis Ombui</span>
+</div>
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Main Content Area -->
+<div class="flex-1">
+<!-- Profile Header -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-[#e7edf3] dark:border-slate-800 mb-6">
+<div class="flex flex-col md:flex-row gap-6 items-start">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 border-4 border-white dark:border-slate-800 shadow-md" data-alt="Davis Ombui, plumber in Diani Beach" style='background-image: url("https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=600&auto=format&fit=crop");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-green-500 border-2 border-white dark:border-slate-900 rounded-full w-5 h-5" title="Online now"></div>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<h1 class="text-2xl font-bold">Davis Ombui</h1>
+<span class="material-symbols-outlined text-primary filled text-xl" title="Verified Provider">verified</span>
+</div>
+<p class="text-[#4c739a] dark:text-slate-400 text-base mb-2">Plumber • Diani Beach</p>
+<div class="flex flex-wrap items-center gap-4 text-sm">
+<span class="flex items-center gap-1 bg-primary/10 text-primary px-2 py-1 rounded font-semibold">
+<span class="material-symbols-outlined text-sm filled">star</span> 4.7 (29 reviews)
+                                </span>
+<span class="text-[#4c739a] dark:text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">history</span> 7 Years Exp.
+                                </span>
+<span class="text-[#4c739a] dark:text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">bolt</span> Responds in 1 hr
+                                </span>
+</div>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<a class="flex-1 md:flex-none border border-[#cfdbe7] dark:border-slate-700 rounded-lg px-6 py-2.5 font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors text-center" href="tel:+254717132868">
+                                Call
+                            </a>
+<a class="flex-1 md:flex-none bg-primary text-white rounded-lg px-6 py-2.5 font-bold hover:opacity-90 transition-opacity text-center" href="https://wa.me/254717132868">
+                                WhatsApp
+                            </a>
+</div>
+</div>
+</div>
+<!-- Tabs Navigation -->
+<div class="border-b border-[#cfdbe7] dark:border-slate-800 mb-6 flex gap-8 overflow-x-auto scrollbar-hide">
+<button class="border-b-4 border-primary text-primary pb-3 font-bold whitespace-nowrap">Portfolio</button>
+<button class="text-[#4c739a] dark:text-slate-400 pb-3 font-bold hover:text-primary transition-colors whitespace-nowrap">About</button>
+<button class="text-[#4c739a] dark:text-slate-400 pb-3 font-bold hover:text-primary transition-colors whitespace-nowrap">Reviews</button>
+<button class="text-[#4c739a] dark:text-slate-400 pb-3 font-bold hover:text-primary transition-colors whitespace-nowrap">Pricing</button>
+</div>
+<!-- Portfolio Gallery -->
+<section class="mb-10">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-xl font-bold">Service Gallery</h2>
+<a class="text-primary font-bold text-sm hover:underline" href="providers.html">View All (9)</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden group cursor-pointer relative" data-alt="Leak repair service in Diani">
+<img alt="Plumbing service 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Leak repair" src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=800&auto=format&fit=crop"/>
+</div>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden group cursor-pointer" data-alt="Bathroom fitting installation">
+<img alt="Plumbing service 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Bathroom fittings" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop"/>
+</div>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden group cursor-pointer" data-alt="Pipe installation work">
+<img alt="Plumbing service 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Pipe installation" src="https://images.unsplash.com/photo-1503389152951-9f343605f61b?q=80&w=800&auto=format&fit=crop"/>
+</div>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden group cursor-pointer" data-alt="Plumbing tool kit">
+<img alt="Plumbing service 4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Plumbing tools" src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?q=80&w=800&auto=format&fit=crop"/>
+</div>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden group cursor-pointer" data-alt="Water tank installation">
+<img alt="Plumbing service 5" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Water tank install" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=800&auto=format&fit=crop"/>
+</div>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden group cursor-pointer relative" data-alt="Emergency plumbing callout">
+<img alt="Plumbing service 6" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Emergency callout" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center text-white font-bold text-lg">+12 more</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="mb-10 bg-white dark:bg-slate-900 rounded-xl p-8 border border-[#e7edf3] dark:border-slate-800">
+<h2 class="text-xl font-bold mb-4">About the Provider</h2>
+<div class="prose dark:prose-invert max-w-none text-[#4c739a] dark:text-slate-300 leading-relaxed space-y-4">
+<p>Davis handles emergency plumbing, leak repairs, and full installations for homes, rentals, and small businesses in Diani and Ukunda.</p>
+<p>Clients trust his fast response times, clean workmanship, and practical advice on reducing water waste.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">plumbing</span>
+<span class="text-sm">Leak repair &amp; diagnostics</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">bathroom</span>
+<span class="text-sm">Bathroom fittings</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">water_drop</span>
+<span class="text-sm">Water tank installs</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">language</span>
+<span class="text-sm">English &amp; Swahili</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews -->
+<section class="mb-10">
+<h2 class="text-xl font-bold mb-6">Customer Reviews</h2>
+<div class="space-y-6">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-[#e7edf3] dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary">GA</div>
+<div>
+<h4 class="font-bold text-sm">Grace Achieng</h4>
+<div class="flex text-primary text-xs">
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined text-xs">star</span>
+</div>
+</div>
+</div>
+<span class="text-[#4c739a] text-xs">5 days ago</span>
+</div>
+<p class="text-[#4c739a] dark:text-slate-300 text-sm italic">"Fixed our leaking sink the same morning. Reliable and respectful."</p>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-[#e7edf3] dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center font-bold text-pink-600">PO</div>
+<div>
+<h4 class="font-bold text-sm">Peter Odhiambo</h4>
+<div class="flex text-primary text-xs">
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined filled text-xs">star</span>
+<span class="material-symbols-outlined text-xs">star</span>
+</div>
+</div>
+</div>
+<span class="text-[#4c739a] text-xs">2 weeks ago</span>
+</div>
+<p class="text-[#4c739a] dark:text-slate-300 text-sm italic">"Installed new bathroom fittings and cleaned up perfectly."</p>
+</div>
+</div>
+</section>
+<!-- Sidebar Booking Widget -->
+<div class="lg:w-[380px]">
+<div class="sticky top-24 space-y-6">
+<!-- Booking Card -->
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-lg border border-[#e7edf3] dark:border-slate-800 p-6">
+<div class="flex justify-between items-baseline mb-6">
+<span class="text-2xl font-bold text-primary">KES 1,200</span>
+<span class="text-[#4c739a] dark:text-slate-400 text-sm">starting price</span>
+</div>
+<div class="space-y-4 mb-6">
+<div>
+<label class="block text-xs font-bold text-[#4c739a] dark:text-slate-400 uppercase mb-2">Select Service</label>
+<select class="w-full bg-[#f0f4f8] dark:bg-slate-800 border-none rounded-lg text-sm py-3 px-4 focus:ring-2 focus:ring-primary">
+<option>Emergency Call-Out</option>
+<option>Leak Repair</option>
+<option>Pipe Installation</option>
+<option>Bathroom Fittings</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold text-[#4c739a] dark:text-slate-400 uppercase mb-2">Pick a Date</label>
+<div class="grid grid-cols-7 gap-1 bg-[#f0f4f8] dark:bg-slate-800 p-3 rounded-lg text-center">
+<span class="text-[10px] text-[#4c739a] font-bold">M</span>
+<span class="text-[10px] text-[#4c739a] font-bold">T</span>
+<span class="text-[10px] text-[#4c739a] font-bold">W</span>
+<span class="text-[10px] text-[#4c739a] font-bold">T</span>
+<span class="text-[10px] text-[#4c739a] font-bold">F</span>
+<span class="text-[10px] text-[#4c739a] font-bold">S</span>
+<span class="text-[10px] text-[#4c739a] font-bold">S</span>
+<!-- Simplified Calendar Row -->
+<button class="text-xs p-1 hover:bg-white rounded transition-colors text-slate-400">14</button>
+<button class="text-xs p-1 hover:bg-white rounded transition-colors">15</button>
+<button class="text-xs p-1 hover:bg-white rounded transition-colors bg-primary text-white font-bold">16</button>
+<button class="text-xs p-1 hover:bg-white rounded transition-colors">17</button>
+<button class="text-xs p-1 hover:bg-white rounded transition-colors">18</button>
+<button class="text-xs p-1 hover:bg-white rounded transition-colors">19</button>
+<button class="text-xs p-1 hover:bg-white rounded transition-colors">20</button>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold text-[#4c739a] dark:text-slate-400 uppercase mb-2">Time Slot</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="border border-[#cfdbe7] dark:border-slate-700 rounded py-2 text-xs font-bold hover:border-primary transition-colors">10:00 AM</button>
+<button class="border border-[#cfdbe7] dark:border-slate-700 rounded py-2 text-xs font-bold hover:border-primary transition-colors">02:30 PM</button>
+<button class="border border-[#cfdbe7] dark:border-slate-700 rounded py-2 text-xs font-bold hover:border-primary transition-colors">05:00 PM</button>
+</div>
+</div>
+</div>
+<a class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 hover:opacity-90 transition-all flex items-center justify-center gap-2" href="https://wa.me/254717132868">
+<span class="material-symbols-outlined">calendar_today</span>
+                            Request Service
+                        </a>
+<p class="text-center text-[10px] text-[#4c739a] mt-4 uppercase font-bold tracking-wider">Quick response for Diani & Ukunda</p>
+</div>
+<!-- Trust Card -->
+<div class="bg-blue-50 dark:bg-blue-950/30 rounded-xl p-5 border border-blue-100 dark:border-blue-900/50">
+<div class="flex items-start gap-4 mb-4">
+<span class="material-symbols-outlined text-primary p-2 bg-white dark:bg-slate-900 rounded-lg">verified_user</span>
+<div>
+<h4 class="font-bold text-sm">Verified Professional</h4>
+<p class="text-xs text-[#4c739a] dark:text-slate-400">Background checked and identity verified by DianiConnect.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary p-2 bg-white dark:bg-slate-900 rounded-lg">monetization_on</span>
+<div>
+<h4 class="font-bold text-sm">Escrow Protection</h4>
+<p class="text-xs text-[#4c739a] dark:text-slate-400">Payment is held securely until you are satisfied with the service.</p>
+</div>
+</div>
+</div>
+<!-- Map/Location -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 border border-[#e7edf3] dark:border-slate-800">
+<div class="flex items-center justify-between mb-3">
+<h4 class="font-bold text-sm">Service Area</h4>
+<span class="text-primary text-xs font-bold">Diani Beach</span>
+</div>
+<div class="w-full h-32 bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden relative" data-location="Diani, Kenya" style="">
+<img alt="Map" class="w-full h-full object-cover opacity-50" data-alt="Stylized map showing Diani area location" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkFTRMxPrYQ7_D9JFEbJ6T43xvjCsV6qKRx2sVQlZkHQmo3C0sFciPLH_L8xGDa0xPemROPrLkL9Jgr5j81xWbkPoOBZFFrIMCUvpQN4VOJp7Nnc8vFyxVHZlm0uKt7Sm-hR4KMvNXdHI757JycM3q2EGEkCyEco5_q0mXPt_ybC9WaArQQnjRTSLHXo7ZeA8pF-YfOSXaD4I6GybElBhdylFFDZMhMniHhzXHt94-QPSp7z5c3KhsIL8RBBDEEzY0PQ-jziICTMJo"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-red-500 text-3xl filled">location_on</span>
+</div>
+</div>
+<p class="text-[11px] text-[#4c739a] mt-3">Exact address shared after confirmation.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-20 border-t border-[#e7edf3] dark:border-slate-800 bg-white dark:bg-background-dark py-12">
+<div class="max-w-[1200px] mx-auto px-10 text-center">
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center gap-2 text-primary opacity-50 grayscale">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z" fill="currentColor"></path>
+</svg>
+</div>
+<span class="font-bold">DianiConnect</span>
+</div>
+<p class="text-[#4c739a] text-sm">Connecting quality local services with the Diani Coast community.</p>
+<div class="flex gap-6 mt-4">
+<a class="text-[#4c739a] hover:text-primary transition-colors text-sm" href="providers.html">Browse Services</a>
+<a class="text-[#4c739a] hover:text-primary transition-colors text-sm" href="provider-registration.html">Become a Provider</a>
+<a class="text-[#4c739a] hover:text-primary transition-colors text-sm" href="index.html#contact">Contact</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        const profileToggle = document.getElementById("profile-menu-toggle");
+        const profileMenu = document.getElementById("profile-mobile-menu");
+        if (profileToggle && profileMenu) {
+            profileToggle.addEventListener("click", () => {
+                const isHidden = profileMenu.classList.toggle("hidden");
+                profileToggle.setAttribute("aria-expanded", String(!isHidden));
+            });
+        }
+    </script>
+</body></html>

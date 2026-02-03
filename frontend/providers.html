@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Service Provider Listings - DianiConnect</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d141b] dark:text-slate-50 min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-solid border-[#e7edf3] dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-4 md:px-10 lg:px-20 py-3">
+<div class="max-w-[1440px] mx-auto flex items-center justify-between gap-4">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 text-primary" href="index.html">
+<span class="material-symbols-outlined text-3xl font-bold">water_drop</span>
+<h2 class="text-[#0d141b] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">DianiConnect</h2>
+</a>
+<div class="hidden md:flex items-center w-full max-w-sm">
+<div class="relative flex w-full h-10 items-stretch rounded-lg">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-[#4c739a]">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input block w-full rounded-lg border-none bg-[#e7edf3] dark:bg-slate-800 pl-10 pr-4 py-2 text-[#0d141b] dark:text-white placeholder:text-[#4c739a] focus:ring-2 focus:ring-primary focus:outline-none text-sm font-normal" placeholder="Search services on the Diani Coast..." value=""/>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 lg:gap-8">
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-[#0d141b] dark:text-slate-200 text-sm font-medium hover:text-primary transition-colors" href="providers.html">Find Services</a>
+<a class="text-[#0d141b] dark:text-slate-200 text-sm font-medium hover:text-primary transition-colors" href="provider-registration.html">Become a Provider</a>
+<a class="text-[#0d141b] dark:text-slate-200 text-sm font-medium hover:text-primary transition-colors" href="index.html#how-it-works">How it Works</a>
+<a class="text-[#0d141b] dark:text-slate-200 text-sm font-medium hover:text-primary transition-colors" href="index.html#about">About Diani Coast</a>
+</nav>
+<div class="hidden sm:flex items-center gap-2">
+<a class="text-sm font-semibold text-[#0d141b] dark:text-slate-200 hover:text-primary transition-colors px-2" href="index.html#contact">Contact</a>
+<a class="min-w-[96px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 text-[#0d141b] dark:text-white text-sm font-bold shadow-sm hover:bg-[#f4f6f8] transition-all flex" href="login.html">
+                        Login
+                    </a>
+<a class="min-w-[110px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-md hover:bg-[#1a76d1] transition-all flex" href="provider-registration.html">
+                        Sign Up
+                    </a>
+</div>
+<button aria-controls="services-mobile-menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-900 p-2 text-[#0d141b] dark:text-white" id="services-menu-toggle" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<div class="lg:hidden hidden border-b border-[#e7edf3] dark:border-slate-800 bg-white dark:bg-background-dark" id="services-mobile-menu">
+<div class="px-4 py-4 flex flex-col gap-3 text-sm">
+<a class="font-semibold text-[#0d141b] dark:text-white" href="providers.html">Find Services</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="index.html#how-it-works">How it Works</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="index.html#about">About Diani Coast</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="provider-registration.html">Become a Provider</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="index.html#contact">Contact</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="index.html#contact">Contact</a>
+<div class="flex gap-2 pt-2">
+<a class="flex-1 text-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-900 py-2 font-bold" href="login.html">Login</a>
+<a class="flex-1 text-center rounded-lg bg-primary text-white py-2 font-bold" href="provider-registration.html">Sign Up</a>
+</div>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="max-w-[1440px] mx-auto flex flex-col md:flex-row gap-6 p-4 md:p-10 lg:px-20">
+<!-- Sidebar Navigation (Filters) -->
+<aside class="w-full md:w-64 lg:w-72 flex-shrink-0">
+<div class="sticky top-24 bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-[#e7edf3] dark:border-slate-800">
+<div class="flex items-center justify-between mb-6">
+<h1 class="text-[#0d141b] dark:text-white text-lg font-bold">Filters</h1>
+<button class="text-primary text-xs font-semibold hover:underline">Clear All</button>
+</div>
+<div class="flex flex-col gap-6">
+<!-- Location Filter -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2 text-[#0d141b] dark:text-white mb-1">
+<span class="material-symbols-outlined text-xl">location_on</span>
+<p class="text-sm font-bold">Locations</p>
+</div>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Diani Beach</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Ukunda</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Galu</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Tiwi</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Msambweni</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Kinondo</span>
+</label>
+</div>
+</div>
+<!-- Price Range -->
+<div class="flex flex-col gap-3 border-t border-[#e7edf3] dark:border-slate-800 pt-6">
+<div class="flex items-center gap-2 text-[#0d141b] dark:text-white mb-1">
+<span class="material-symbols-outlined text-xl">payments</span>
+<p class="text-sm font-bold">Price Range</p>
+</div>
+<input class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer dark:bg-gray-700" type="range"/>
+<div class="flex justify-between text-xs text-[#4c739a]">
+<span>KES 500</span>
+<span>KES 10,000+</span>
+</div>
+</div>
+<!-- Service Type -->
+<div class="flex flex-col gap-3 border-t border-[#e7edf3] dark:border-slate-800 pt-6">
+<div class="flex items-center gap-2 text-[#0d141b] dark:text-white mb-1">
+<span class="material-symbols-outlined text-xl">construction</span>
+<p class="text-sm font-bold">Service Type</p>
+</div>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Welding</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Plumbing</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Electrical</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Beauty &amp; Braids</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-[#4c739a] dark:text-slate-400 group-hover:text-primary">Construction</span>
+</label>
+</div>
+</div>
+<!-- Ratings -->
+<div class="flex flex-col gap-3 border-t border-[#e7edf3] dark:border-slate-800 pt-6">
+<div class="flex items-center gap-2 text-[#0d141b] dark:text-white mb-1">
+<span class="material-symbols-outlined text-xl">star</span>
+<p class="text-sm font-bold">Min Rating</p>
+</div>
+<div class="flex gap-1">
+<button class="w-8 h-8 rounded border border-[#e7edf3] dark:border-slate-800 flex items-center justify-center text-xs font-medium bg-primary text-white">4+</button>
+<button class="w-8 h-8 rounded border border-[#e7edf3] dark:border-slate-800 flex items-center justify-center text-xs font-medium dark:text-slate-400">3+</button>
+<button class="w-8 h-8 rounded border border-[#e7edf3] dark:border-slate-800 flex items-center justify-center text-xs font-medium dark:text-slate-400">2+</button>
+<button class="w-8 h-8 rounded border border-[#e7edf3] dark:border-slate-800 flex items-center justify-center text-xs font-medium dark:text-slate-400">All</button>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 flex cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm transition-all hover:bg-[#1a76d1]">
+                    Apply Filters
+                </button>
+</div>
+</aside>
+<!-- Listings Content -->
+<div class="flex-1">
+<!-- Header Section -->
+<div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+<div>
+<h2 class="text-[#0d141b] dark:text-white text-3xl font-black leading-tight tracking-[-0.033em]">Verified Providers on the Diani Coast</h2>
+<p class="text-[#4c739a] dark:text-slate-400 text-base font-normal">Serving Diani, Ukunda, Galu, Tiwi, Msambweni, and Kinondo</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 rounded-lg h-10 px-4 bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 text-[#0d141b] dark:text-white text-sm font-bold shadow-sm">
+<span class="material-symbols-outlined text-xl">sort</span>
+                        Sort: Recommended
+                        <span class="material-symbols-outlined text-xl">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Chips/Quick Filters -->
+<div class="flex gap-2 overflow-x-auto pb-4 scrollbar-hide">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-4">
+<span class="text-sm font-semibold">All Services</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 px-4">
+<span class="material-symbols-outlined text-lg">construction</span>
+<span class="text-sm font-medium">Welding</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 px-4">
+<span class="material-symbols-outlined text-lg">plumbing</span>
+<span class="text-sm font-medium">Plumbing</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 px-4">
+<span class="material-symbols-outlined text-lg">bolt</span>
+<span class="text-sm font-medium">Electrical</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 px-4">
+<span class="material-symbols-outlined text-lg">home_repair_service</span>
+<span class="text-sm font-medium">Construction</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 px-4">
+<span class="material-symbols-outlined text-lg">spa</span>
+<span class="text-sm font-medium">Beauty</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 px-4">
+<span class="material-symbols-outlined text-lg">travel_explore</span>
+<span class="text-sm font-medium">Tours</span>
+</button>
+</div>
+<!-- Provider Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 py-4">
+<!-- Provider Card 1 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-[#e7edf3] dark:border-slate-800 hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-square w-full">
+<div class="absolute inset-0 bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Skilled welder working on a metal gate in Diani" style='background-image: url("https://images.unsplash.com/photo-1489515217757-5fd1be406fef?q=80&w=800&auto=format&fit=crop");'></div>
+<div class="absolute top-3 left-3 flex gap-1">
+<span class="bg-primary/90 text-white text-[10px] font-bold px-2 py-1 rounded flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs">verified</span> VERIFIED
+                            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#0d141b] dark:text-white font-bold text-lg">Moses Welding</h3>
+<p class="text-primary text-sm font-semibold uppercase tracking-wider">Welding &amp; Fabrication</p>
+</div>
+<div class="flex items-center gap-1 bg-[#fef9c3] px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm text-[#854d0e] fill-1">star</span>
+<span class="text-[#854d0e] text-xs font-bold">4.8</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-[#4c739a] dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>Diani Beach • 1.4km away</span>
+</div>
+<p class="text-sm font-bold text-[#0d141b] dark:text-white mt-1">From KES 2,500</p>
+<a class="w-full mt-3 rounded-lg bg-primary py-2.5 text-white text-sm font-bold shadow-sm hover:bg-[#1a76d1] transition-colors text-center" href="provider-profile.html">View Profile</a>
+</div>
+</div>
+<!-- Provider Card 2 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-[#e7edf3] dark:border-slate-800 hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-square w-full">
+<div class="absolute inset-0 bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Architect reviewing building plans in Ukunda" style='background-image: url("https://images.unsplash.com/photo-1451976426598-a7593bd6d0b2?q=80&w=800&auto=format&fit=crop");'></div>
+<div class="absolute top-3 left-3 flex gap-1">
+<span class="bg-primary/90 text-white text-[10px] font-bold px-2 py-1 rounded flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs">verified</span> VERIFIED
+                            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#0d141b] dark:text-white font-bold text-lg">Jeff Njoroge</h3>
+<p class="text-primary text-sm font-semibold uppercase tracking-wider">Architect &amp; Contractor</p>
+</div>
+<div class="flex items-center gap-1 bg-[#fef9c3] px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm text-[#854d0e] fill-1">star</span>
+<span class="text-[#854d0e] text-xs font-bold">4.9</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-[#4c739a] dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>Ukunda • 3.0km away</span>
+</div>
+<p class="text-sm font-bold text-[#0d141b] dark:text-white mt-1">From KES 5,000</p>
+<a class="w-full mt-3 rounded-lg bg-primary py-2.5 text-white text-sm font-bold shadow-sm hover:bg-[#1a76d1] transition-colors text-center" href="provider-profile-jeff.html">View Profile</a>
+</div>
+</div>
+<!-- Provider Card 3 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-[#e7edf3] dark:border-slate-800 hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-square w-full">
+<div class="absolute inset-0 bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Plumber repairing a sink in Diani" style='background-image: url("https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=800&auto=format&fit=crop");'></div>
+<div class="absolute top-3 left-3 flex gap-1">
+<span class="bg-primary/90 text-white text-[10px] font-bold px-2 py-1 rounded flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs">verified</span> VERIFIED
+                            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#0d141b] dark:text-white font-bold text-lg">Davis Ombui</h3>
+<p class="text-primary text-sm font-semibold uppercase tracking-wider">Plumber</p>
+</div>
+<div class="flex items-center gap-1 bg-[#fef9c3] px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm text-[#854d0e] fill-1">star</span>
+<span class="text-[#854d0e] text-xs font-bold">4.7</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-[#4c739a] dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>Diani • 1.2km away</span>
+</div>
+<p class="text-sm font-bold text-[#0d141b] dark:text-white mt-1">From KES 1,200</p>
+<a class="w-full mt-3 rounded-lg bg-primary py-2.5 text-white text-sm font-bold shadow-sm hover:bg-[#1a76d1] transition-colors text-center" href="provider-profile-davis.html">View Profile</a>
+</div>
+</div>
+<!-- Provider Card 4 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-[#e7edf3] dark:border-slate-800 hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-square w-full">
+<div class="absolute inset-0 bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Luxury beauty salon interior in Diani" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZ4MUkIrya3lprZ3b8_Zr9OjoLnpKy1ejBWAXjj2dUsd3xcW1CIMS_vpyc7iVQCGOXZrj_Ukoc5qNMPAjTLjiM9iVmy9W2gbeF97SAI-dobdSocz0KiaNMuhH0W1KTCGWwSfuFftzjD1SWXMGKQUmDym6Ncnn1L6yjbyWp2ZZ2935lT_S5gd00rVPGEzPdFEO1xUxmZVyCRhIDVnlPHor_8eEhO6vdA6q_skBvWbck6fzQTEIeRnYBNej3ol7GAl0wYXyhTS6aLmNh");'></div>
+<div class="absolute top-3 left-3 flex gap-1">
+<span class="bg-primary/90 text-white text-[10px] font-bold px-2 py-1 rounded flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs">verified</span> VERIFIED
+                            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#0d141b] dark:text-white font-bold text-lg">Galu Beauty Studio</h3>
+<p class="text-primary text-sm font-semibold uppercase tracking-wider">Beauty &amp; Braids</p>
+</div>
+<div class="flex items-center gap-1 bg-[#fef9c3] px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm text-[#854d0e] fill-1">star</span>
+<span class="text-[#854d0e] text-xs font-bold">5.0</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-[#4c739a] dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>Galu • 3.2km away</span>
+</div>
+<p class="text-sm font-bold text-[#0d141b] dark:text-white mt-1">From KES 1,500</p>
+<a class="w-full mt-3 rounded-lg bg-primary py-2.5 text-white text-sm font-bold shadow-sm hover:bg-[#1a76d1] transition-colors text-center" href="provider-profile-beauty.html">View Profile</a>
+</div>
+</div>
+<!-- Provider Card 5 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-[#e7edf3] dark:border-slate-800 hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-square w-full">
+<div class="absolute inset-0 bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Technician repairing appliances in Ukunda" style='background-image: url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=800&auto=format&fit=crop");'></div>
+<div class="absolute top-3 left-3 flex gap-1">
+<span class="bg-primary/90 text-white text-[10px] font-bold px-2 py-1 rounded flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs">verified</span> VERIFIED
+                            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#0d141b] dark:text-white font-bold text-lg">Ukunda Appliance Repairs</h3>
+<p class="text-primary text-sm font-semibold uppercase tracking-wider">Appliance Repair</p>
+</div>
+<div class="flex items-center gap-1 bg-[#fef9c3] px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm text-[#854d0e] fill-1">star</span>
+<span class="text-[#854d0e] text-xs font-bold">4.6</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-[#4c739a] dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>Msambweni • 9.0km away</span>
+</div>
+<p class="text-sm font-bold text-[#0d141b] dark:text-white mt-1">From KES 2,000</p>
+<a class="w-full mt-3 rounded-lg bg-primary py-2.5 text-white text-sm font-bold shadow-sm hover:bg-[#1a76d1] transition-colors text-center" href="provider-profile-appliance.html">View Profile</a>
+</div>
+</div>
+<!-- Provider Card 6 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-[#e7edf3] dark:border-slate-800 hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-square w-full">
+<div class="absolute inset-0 bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Local guide showing the Diani Coast shoreline" style='background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop");'></div>
+<div class="absolute top-3 left-3 flex gap-1">
+<span class="bg-primary/90 text-white text-[10px] font-bold px-2 py-1 rounded flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs">verified</span> VERIFIED
+                            </span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-[#0d141b] dark:text-white font-bold text-lg">South Coast Tours</h3>
+<p class="text-primary text-sm font-semibold uppercase tracking-wider">Local Excursions</p>
+</div>
+<div class="flex items-center gap-1 bg-[#fef9c3] px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm text-[#854d0e] fill-1">star</span>
+<span class="text-[#854d0e] text-xs font-bold">4.9</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-[#4c739a] dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>Diani • 0.5km away</span>
+</div>
+<p class="text-sm font-bold text-[#0d141b] dark:text-white mt-1">From KES 4,000</p>
+<a class="w-full mt-3 rounded-lg bg-primary py-2.5 text-white text-sm font-bold shadow-sm hover:bg-[#1a76d1] transition-colors text-center" href="provider-profile-tours.html">View Profile</a>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-center gap-2 mt-12 pb-10">
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 text-[#4c739a] hover:bg-[#e7edf3] transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-primary text-white font-bold">1</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 text-[#0d141b] dark:text-white font-medium hover:bg-[#e7edf3] transition-colors">2</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 text-[#0d141b] dark:text-white font-medium hover:bg-[#e7edf3] transition-colors">3</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-white dark:bg-slate-900 border border-[#e7edf3] dark:border-slate-800 text-[#4c739a] hover:bg-[#e7edf3] transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Map FAB (Floating Action Button) for Mobile/Tablet context -->
+<div class="fixed bottom-8 right-8 z-40 hidden lg:block">
+<button class="flex items-center gap-2 px-6 py-3 bg-[#101922] text-white rounded-full shadow-2xl hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">map</span>
+<span class="font-bold">View Map</span>
+</button>
+</div>
+<script>
+        const servicesToggle = document.getElementById("services-menu-toggle");
+        const servicesMenu = document.getElementById("services-mobile-menu");
+        if (servicesToggle && servicesMenu) {
+            servicesToggle.addEventListener("click", () => {
+                const isHidden = servicesMenu.classList.toggle("hidden");
+                servicesToggle.setAttribute("aria-expanded", String(!isHidden));
+            });
+        }
+    </script>
+</body></html>

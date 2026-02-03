@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DianiConnect Sign Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8dee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "sand": "#f9f6f1",
+                        "lagoon": "#0ea5a5",
+                        "ocean": "#0f766e",
+                        "sun": "#f2c14e",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d141b] dark:text-slate-50 min-h-screen">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7edf3] bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm px-4 md:px-20 lg:px-40 py-3">
+<a class="flex items-center gap-4 text-primary" href="index.html">
+<div class="size-6">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#0d141b] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">DianiConnect</h2>
+</a>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#0d141b] dark:text-slate-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="providers.html">Find Services</a>
+<a class="text-[#0d141b] dark:text-slate-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="provider-registration.html">Become a Provider</a>
+<a class="text-[#0d141b] dark:text-slate-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="index.html#about">About Diani Coast</a>
+</nav>
+<div class="hidden md:flex items-center gap-2">
+<a class="text-sm font-semibold text-[#0d141b] dark:text-slate-300 hover:text-primary transition-colors px-3" href="account.html">My Account</a>
+<a class="flex min-w-[96px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-white/80 dark:bg-slate-800 text-[#0d141b] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-slate-100 dark:hover:bg-slate-700 transition-all border border-[#e7edf3] dark:border-slate-700" href="login.html">
+<span>Login</span>
+</a>
+<a class="flex min-w-[96px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-all" href="signup.html">
+<span>Sign Up</span>
+</a>
+</div>
+<button aria-controls="signup-mobile-menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-800 p-2 text-[#0d141b] dark:text-white" id="signup-menu-toggle" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<div class="md:hidden hidden border-b border-[#e7edf3] dark:border-slate-800 bg-background-light dark:bg-background-dark" id="signup-mobile-menu">
+<div class="px-4 py-4 flex flex-col gap-3 text-sm">
+<a class="font-semibold text-[#0d141b] dark:text-white" href="providers.html">Find Services</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="provider-registration.html">Become a Provider</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="index.html#about">About Diani Coast</a>
+<a class="text-[#0d141b] dark:text-slate-300" href="account.html">My Account</a>
+<div class="flex gap-2 pt-2">
+<a class="flex-1 text-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-800 py-2 font-bold" href="login.html">Login</a>
+<a class="flex-1 text-center rounded-lg bg-primary text-white py-2 font-bold" href="signup.html">Sign Up</a>
+</div>
+</div>
+</div>
+<main class="max-w-[1100px] mx-auto px-4 md:px-10 py-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+<section class="bg-white dark:bg-slate-900 rounded-2xl border border-[#e7edf3] dark:border-slate-800 p-8 shadow-sm order-2 lg:order-1">
+<h2 class="text-2xl font-bold">Create your account</h2>
+<p class="text-sm text-[#4c739a] dark:text-slate-400 mt-1">Join DianiConnect and connect with trusted providers.</p>
+<form class="mt-6 space-y-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="flex flex-col gap-2 text-sm font-semibold">
+First Name
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="Amina" type="text"/>
+</label>
+<label class="flex flex-col gap-2 text-sm font-semibold">
+Last Name
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="Otieno" type="text"/>
+</label>
+</div>
+<label class="flex flex-col gap-2 text-sm font-semibold">
+Email Address
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="you@example.com" type="email"/>
+</label>
+<label class="flex flex-col gap-2 text-sm font-semibold">
+Phone Number
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="+254 7XX XXX XXX" type="tel"/>
+</label>
+<label class="flex flex-col gap-2 text-sm font-semibold">
+Preferred Location
+<select class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4">
+<option>Diani Beach</option>
+<option>Ukunda</option>
+<option>Galu</option>
+<option>Tiwi</option>
+<option>Msambweni</option>
+<option>Kinondo</option>
+</select>
+</label>
+<label class="flex flex-col gap-2 text-sm font-semibold">
+Password
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="••••••••" type="password"/>
+</label>
+<button class="w-full rounded-lg bg-primary text-white font-bold py-3">Create Account</button>
+<p class="text-center text-sm text-[#4c739a] dark:text-slate-400">Already have an account? <a class="text-primary font-bold hover:underline" href="login.html">Sign in</a></p>
+</form>
+</section>
+<section class="relative rounded-2xl overflow-hidden min-h-[320px] order-1 lg:order-2">
+<div class="absolute inset-0 bg-cover bg-center" style='background-image: linear-gradient(120deg, rgba(14, 165, 233, 0.55) 0%, rgba(15, 118, 110, 0.55) 45%, rgba(242, 193, 78, 0.45) 100%), url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop");'></div>
+<div class="relative z-10 p-8 text-white">
+<h1 class="text-3xl md:text-4xl font-black leading-tight">Discover trusted services</h1>
+<p class="text-white/90 mt-3">Find plumbing, welding, electrical, beauty, and tours from verified locals across the Diani Coast.</p>
+<div class="mt-6 flex flex-wrap gap-2 text-[11px] uppercase tracking-[0.2em] text-white/80">
+<span class="px-3 py-1 rounded-full bg-white/15">Diani Beach</span>
+<span class="px-3 py-1 rounded-full bg-white/15">Ukunda</span>
+<span class="px-3 py-1 rounded-full bg-white/15">Galu</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<script>
+        const signupToggle = document.getElementById("signup-menu-toggle");
+        const signupMenu = document.getElementById("signup-mobile-menu");
+        if (signupToggle && signupMenu) {
+            signupToggle.addEventListener("click", () => {
+                const isHidden = signupMenu.classList.toggle("hidden");
+                signupToggle.setAttribute("aria-expanded", String(!isHidden));
+            });
+        }
+    </script>
+</body>
+</html>
