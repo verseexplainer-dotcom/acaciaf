@@ -2,8 +2,12 @@
 
 This repo now has a production-ready baseline:
 - `frontend/` static HTML pages
-- `backend/` Node.js API (Express + Postgres) that can also serve the frontend
+- `backend/` Node.js API (Express + Postgres)
 - `db/schema.sql` for initial database tables
+
+## Stack (Supabase + Vercel)
+- Supabase: Postgres database + Auth (email/password)
+- Vercel: static frontend + serverless API
 
 ## Structure
 - `frontend/index.html` (home)
@@ -18,30 +22,49 @@ This repo now has a production-ready baseline:
 ## Local Setup
 1. `cd backend`
 2. `cp .env.example .env`
-3. Fill in `.env`
+3. Fill in `.env` (see Supabase setup below)
 4. `npm install`
 5. `npm run dev`
 
-## Database Setup (Postgres)
-- Run `db/schema.sql` in your Truehost Postgres database.
+## Supabase Setup
+1. Create a Supabase project.
+2. In the Supabase SQL editor, run `db/schema.sql`.
+3. (Optional) Run `db/seed.providers.sql` for starter providers.
+4. From Project Settings → Database, copy a Postgres connection string.
+   - Prefer the Transaction Pooler connection string for serverless.
+5. From Project Settings → API, copy:
+   - `SUPABASE_URL`
+   - `SUPABASE_ANON_KEY`
+6. In Auth settings, decide if you want email confirmations enabled (disable for quick testing).
+
+## Vercel Deployment (Frontend + API)
+1. Deploy the repo root to Vercel. `vercel.json` maps:
+   - `/api/*` → Express API
+   - `/*` → `frontend/` static pages
+2. Set Vercel environment variables:
+   - `DATABASE_URL`
+   - `DB_SSL=true`
+   - `SUPABASE_URL`
+   - `SUPABASE_ANON_KEY`
+   - `SERVE_STATIC=false`
+   - `CORS_ORIGIN` (only if hosting the frontend separately)
+   - Twilio variables if you want WhatsApp booking notifications
+3. Redeploy, then visit `/api/health` to verify.
+
+## Auth Notes
+- The login/signup/account pages load Supabase config from `/api/config`.
+- Signup stores metadata (first name, last name, phone, preferred location) in Supabase Auth user metadata.
 
 ## Seed Data (Optional)
 - Run `db/seed.providers.sql` to insert starter providers.
 - Update locations or details in that file before running it.
 
-## Truehost (cPanel) Node.js App
-1. Upload both `backend/` and `frontend/` folders so they remain siblings.
-2. Create a Node.js app with application root set to `backend/`.
-3. Set the startup file to `src/server.js`.
-4. Add environment variables from `backend/.env.example`.
-5. Set `SERVE_STATIC=true` and `STATIC_DIR=../frontend` to serve the frontend and API on the same domain.
-6. Set `DATABASE_URL` (preferred) or the `DB_*` variables.
-7. Keep `CORS_ORIGIN` empty for same-origin; only set it if you host the frontend separately.
-
 ## API Endpoints (Starter)
 - `GET /api/health`
 - `GET /api/health?db=1`
+- `GET /api/config`
 - `GET /api/providers`
 - `POST /api/providers`
+- `POST /api/bookings`
 
 When the frontend is served by the same app, call the API with same-origin paths like `/api/providers`.

@@ -74,18 +74,20 @@
 </div>
 </div>
 </div>
-<main class="max-w-[1100px] mx-auto px-4 md:px-10 py-12">
+<main class="max-w-[1100px] mx-auto px-4 md:px-10 py-12" id="account-auth">
 <div class="flex flex-col gap-8">
 <section class="bg-white dark:bg-slate-900 rounded-2xl border border-[#e7edf3] dark:border-slate-800 p-8 shadow-sm">
 <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
 <div>
 <p class="text-sm text-[#4c739a] dark:text-slate-400">Welcome back</p>
-<h1 class="text-3xl font-black">Your DianiConnect Account</h1>
+<h1 class="text-3xl font-black" id="account-user-name">Your DianiConnect Account</h1>
+<p class="text-sm text-[#4c739a] dark:text-slate-400 mt-1">Signed in as <span id="account-user-email"></span></p>
 <p class="text-sm text-[#4c739a] dark:text-slate-400 mt-2">Manage your saved providers, recent requests, and preferred locations.</p>
 </div>
 <div class="flex gap-3">
 <a class="rounded-lg bg-primary text-white font-bold px-5 py-3" href="providers.html">Find a Service</a>
 <a class="rounded-lg border border-[#e7edf3] dark:border-slate-700 font-bold px-5 py-3" href="provider-registration.html">Become a Provider</a>
+<button class="rounded-lg border border-[#e7edf3] dark:border-slate-700 font-bold px-5 py-3" id="account-logout" type="button">Sign Out</button>
 </div>
 </div>
 </section>
@@ -128,5 +130,7 @@
             });
         }
     </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/auth.js"></script>
 </body>
 </html>

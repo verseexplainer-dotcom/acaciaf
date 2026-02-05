@@ -55,7 +55,7 @@
 <a class="flex min-w-[96px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-all" href="login.html">
 <span>Login</span>
 </a>
-<a class="flex min-w-[96px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-white/80 dark:bg-slate-800 text-[#0d141b] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-slate-100 dark:hover:bg-slate-700 transition-all border border-[#e7edf3] dark:border-slate-700" href="provider-registration.html">
+<a class="flex min-w-[96px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-white/80 dark:bg-slate-800 text-[#0d141b] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-slate-100 dark:hover:bg-slate-700 transition-all border border-[#e7edf3] dark:border-slate-700" href="signup.html">
 <span>Sign Up</span>
 </a>
 </div>
@@ -72,7 +72,7 @@
 <a class="text-[#0d141b] dark:text-slate-300" href="index.html#contact">Contact</a>
 <div class="flex gap-2 pt-2">
 <a class="flex-1 text-center rounded-lg bg-primary text-white py-2 font-bold" href="login.html">Login</a>
-<a class="flex-1 text-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-800 py-2 font-bold" href="provider-registration.html">Sign Up</a>
+<a class="flex-1 text-center rounded-lg border border-[#e7edf3] dark:border-slate-700 bg-white dark:bg-slate-800 py-2 font-bold" href="signup.html">Sign Up</a>
 </div>
 </div>
 </div>
@@ -93,14 +93,14 @@
 <section class="bg-white dark:bg-slate-900 rounded-2xl border border-[#e7edf3] dark:border-slate-800 p-8 shadow-sm">
 <h2 class="text-2xl font-bold">Login</h2>
 <p class="text-sm text-[#4c739a] dark:text-slate-400 mt-1">Access your DianiConnect account.</p>
-<form class="mt-6 space-y-4">
+<form class="mt-6 space-y-4" id="login-form">
 <label class="flex flex-col gap-2 text-sm font-semibold">
 Email Address
-<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="you@example.com" type="email"/>
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="login-email" placeholder="you@example.com" type="email"/>
 </label>
 <label class="flex flex-col gap-2 text-sm font-semibold">
 Password
-<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="••••••••" type="password"/>
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="login-password" placeholder="••••••••" type="password"/>
 </label>
 <div class="flex items-center justify-between text-sm">
 <label class="flex items-center gap-2">
@@ -109,8 +109,9 @@ Remember me
 </label>
 <a class="text-primary font-semibold hover:underline" href="index.html#contact">Forgot password?</a>
 </div>
-<button class="w-full rounded-lg bg-primary text-white font-bold py-3">Login</button>
-<p class="text-center text-sm text-[#4c739a] dark:text-slate-400">New here? <a class="text-primary font-bold hover:underline" href="provider-registration.html">Create an account</a></p>
+<p class="text-sm text-red-600 hidden" id="login-error"></p>
+<button class="w-full rounded-lg bg-primary text-white font-bold py-3" id="login-submit">Login</button>
+<p class="text-center text-sm text-[#4c739a] dark:text-slate-400">New here? <a class="text-primary font-bold hover:underline" href="signup.html">Create an account</a></p>
 </form>
 </section>
 </div>
@@ -125,5 +126,7 @@ Remember me
             });
         }
     </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/auth.js"></script>
 </body>
 </html>

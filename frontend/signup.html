@@ -81,28 +81,28 @@
 <section class="bg-white dark:bg-slate-900 rounded-2xl border border-[#e7edf3] dark:border-slate-800 p-8 shadow-sm order-2 lg:order-1">
 <h2 class="text-2xl font-bold">Create your account</h2>
 <p class="text-sm text-[#4c739a] dark:text-slate-400 mt-1">Join DianiConnect and connect with trusted providers.</p>
-<form class="mt-6 space-y-4">
+<form class="mt-6 space-y-4" id="signup-form">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 <label class="flex flex-col gap-2 text-sm font-semibold">
 First Name
-<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="Amina" type="text"/>
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="signup-first-name" placeholder="Amina" type="text"/>
 </label>
 <label class="flex flex-col gap-2 text-sm font-semibold">
 Last Name
-<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="Otieno" type="text"/>
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="signup-last-name" placeholder="Otieno" type="text"/>
 </label>
 </div>
 <label class="flex flex-col gap-2 text-sm font-semibold">
 Email Address
-<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="you@example.com" type="email"/>
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="signup-email" placeholder="you@example.com" type="email"/>
 </label>
 <label class="flex flex-col gap-2 text-sm font-semibold">
 Phone Number
-<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="+254 7XX XXX XXX" type="tel"/>
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="signup-phone" placeholder="+254 7XX XXX XXX" type="tel"/>
 </label>
 <label class="flex flex-col gap-2 text-sm font-semibold">
 Preferred Location
-<select class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4">
+<select class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="signup-location">
 <option>Diani Beach</option>
 <option>Ukunda</option>
 <option>Galu</option>
@@ -113,9 +113,11 @@ Preferred Location
 </label>
 <label class="flex flex-col gap-2 text-sm font-semibold">
 Password
-<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" placeholder="••••••••" type="password"/>
+<input class="form-input rounded-lg border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-12 px-4" id="signup-password" placeholder="••••••••" type="password"/>
 </label>
-<button class="w-full rounded-lg bg-primary text-white font-bold py-3">Create Account</button>
+<p class="text-sm text-red-600 hidden" id="signup-error"></p>
+<p class="text-sm text-green-700 hidden" id="signup-success">Account created. Check your email to confirm your account.</p>
+<button class="w-full rounded-lg bg-primary text-white font-bold py-3" id="signup-submit">Create Account</button>
 <p class="text-center text-sm text-[#4c739a] dark:text-slate-400">Already have an account? <a class="text-primary font-bold hover:underline" href="login.html">Sign in</a></p>
 </form>
 </section>
@@ -143,5 +145,7 @@ Password
             });
         }
     </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/auth.js"></script>
 </body>
 </html>
