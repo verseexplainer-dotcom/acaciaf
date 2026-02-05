@@ -5,6 +5,9 @@ This repo now has a production-ready baseline:
 - `backend/` Node.js API (Express + Postgres)
 - `db/schema.sql` for initial database tables
 
+## Repository
+- GitLab: https://gitlab.com/paulmasai-group/diani-connect
+
 ## Stack (Supabase + Vercel)
 - Supabase: Postgres database + Auth (email/password)
 - Vercel: static frontend + serverless API
